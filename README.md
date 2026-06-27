@@ -1,13 +1,3 @@
-<<<<<<< HEAD
-# Age Calculator
-
-<Image
-      src="/Basic.png"
-      width={500}
-      height={500}
-      alt="Basic Age Calculator"
-    />
-=======
 # Basic Age Calculator
 
 A simple Age Calculator built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui.
@@ -50,7 +40,6 @@ bun dev
 ```
 ## Preview
  #### basic
- <img width="447" height="271" alt="Basic" src="https://github.com/user-attachments/assets/a2168417-78a1-446f-aa15-70fd815cb6c1" />
 
 Open http://localhost:3000 in your browser.
 
@@ -69,4 +58,4 @@ Open http://localhost:3000 in your browser.
 ## License
 
 This project is open source and available under the MIT License.
->>>>>>> 78bc9db61d30aed677cadd34f65d66ace837c9ce
+
